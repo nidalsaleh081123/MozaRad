@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en" data-lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#081a22" />
+  <meta name="description" content="MozaRad is a MozaicAI initiative exploring AI-assisted chest X-ray analysis, multi-label classification, and visual model explainability. / مبادرة من MozaicAI لاستكشاف تحليل صور الأشعة السينية للصدر بالذكاء الاصطناعي." />
+  <meta property="og:title" content="MozaRad — Radiology, with more insight" />
+  <meta property="og:description" content="An AI-powered radiology research initiative by MozaicAI." />
+  <meta property="og:type" content="website" />
+  <title>MozaRad — Intelligent Radiology by MozaicAI | مُوزَراد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="brand-overrides.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-scan" aria-hidden="true"><span></span></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="MozaRad home">
+      <img class="brand-logo" src="assets-mozarad-logo.webp" alt="MozaRad logo" />
+      <span class="brand-name">Moza<span>Rad</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about"><span class="en">About</span><span class="ar">عن المشروع</span></a>
+      <a href="#capabilities"><span class="en">Capabilities</span><span class="ar">القدرات</span></a>
+      <a href="#approach"><span class="en">Our approach</span><span class="ar">منهجنا</span></a>
+      <a href="#mozaic"><span class="en">MozaicAI</span><span class="ar">MozaicAI</span></a>
+    </nav>
+    <div class="header-right">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-en">EN</span><span class="lang-sep">/</span><span class="lang-ar">عربي</span>
+      </button>
+      <a class="header-cta magnetic" href="#about">
+        <span class="en">Discover MozaRad</span><span class="ar">اكتشف مُوزَراد</span> <span>↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span>
+          <span class="en">A MozaicAI initiative</span><span class="ar">مبادرة من MozaicAI</span>
+        </div>
+        <h1>
+          <span class="line"><span class="en scramble">Radiology,</span><span class="ar">الأشعة،</span></span><br>
+          <em><span class="en scramble">with more insight.</span><span class="ar">بفهم أعمق.</span></em>
+        </h1>
+        <p class="hero-lead">
+          <span class="en">Exploring how artificial intelligence can support chest X-ray interpretation through multi-label analysis and visual explainability.</span>
+          <span class="ar">نستكشف كيف يمكن للذكاء الاصطناعي أن يدعم قراءة صور الأشعة السينية للصدر عبر التحليل متعدد الفئات والتفسير البصري.</span>
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary magnetic" href="#about"><span class="en">Explore the project</span><span class="ar">استكشف المشروع</span> <span>↘</span></a>
+          <a class="text-link" href="#capabilities"><span class="en">See what we're building</span><span class="ar">شاهد ما نبنيه</span> <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span>
+          <span class="en">AI research · Chest X-ray · Explainable insights</span>
+          <span class="ar">بحث في الذكاء الاصطناعي · أشعة الصدر · رؤى قابلة للتفسير</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-2" aria-label="Illustrative chest X-ray analysis visualization">
+        <div class="visual-orbit orbit-a"></div>
+        <div class="visual-orbit orbit-b"></div>
+        <div class="scan-card tilt-target">
+          <div class="scan-top"><span>MOZARAD / IMAGING VIEW</span><span class="scan-live"><i></i> CONCEPT</span></div>
+          <div class="xray-frame" id="xrayFrame">
+            <div class="xray-grid"></div>
+            <svg class="lungs" viewBox="0 0 360 420" role="img" aria-label="Stylized chest X-ray illustration">
+              <defs>
+                <radialGradient id="lungGlow" cx="50%" cy="45%" r="55%">
+                  <stop offset="0" stop-color="#b9e8ff" stop-opacity=".85"/>
+                  <stop offset=".65" stop-color="#5a9ec6" stop-opacity=".45"/>
+                  <stop offset="1" stop-color="#1b4260" stop-opacity=".12"/>
+                </radialGradient>
+                <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+              </defs>
+              <path d="M174 35 C151 52 146 81 145 116 C143 154 126 176 108 195 C88 218 78 252 80 294 C82 340 103 368 132 359 C159 351 164 309 166 271 L174 35Z" fill="url(#lungGlow)" opacity=".8"/>
+              <path d="M186 35 C209 52 214 81 215 116 C217 154 234 176 252 195 C272 218 282 252 280 294 C278 340 257 368 228 359 C201 351 196 309 194 271 L186 35Z" fill="url(#lungGlow)" opacity=".8"/>
+              <path d="M180 32 L180 376 M133 72 Q180 99 227 72 M110 126 Q180 157 250 126 M91 185 Q180 219 269 185 M84 246 Q180 277 276 246 M100 309 Q180 334 260 309" stroke="#bceaff" stroke-opacity=".42" stroke-width="3" fill="none"/>
+              <path d="M180 48 C166 92 164 142 180 190 C197 236 191 295 180 361" stroke="#e1f6ff" stroke-opacity=".7" stroke-width="7" fill="none" filter="url(#soft)"/>
+              <path d="M180 48 C166 92 164 142 180 190 C197 236 191 295 180 361" stroke="#d7f4ff" stroke-opacity=".65" stroke-width="2" fill="none"/>
+              <path d="M126 202 C143 215 156 224 180 224 C204 224 217 215 234 202" stroke="#c6edff" stroke-opacity=".55" stroke-width="4" fill="none"/>
+              <circle cx="238" cy="254" r="34" fill="#51d7e8" opacity=".14" filter="url(#soft)"/>
+              <circle cx="238" cy="254" r="8" fill="#74e9f2" opacity=".85"/>
+            </svg>
+            <div class="heat" aria-hidden="true"></div>
+            <div class="scan-line" aria-hidden="true"></div>
+            <div class="scan-crosshair"></div>
+            <div class="scan-tag tag-one"><span class="en">AI EXPLORATION</span><span class="ar">استكشاف ذكي</span> <span>01</span></div>
+            <div class="scan-tag tag-two"><span class="en">VISUAL EXPLANATION</span><span class="ar">تفسير بصري</span> <span>02</span></div>
+            <div class="scan-hint"><span class="en">Move across the scan</span><span class="ar">حرّك المؤشر فوق الصورة</span></div>
+          </div>
+          <div class="scan-bottom"><span>CHEST X-RAY / ILLUSTRATIVE VISUAL</span><span class="scan-coords">37.5° N&nbsp; 40.2° E</span></div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon">✳</span><span><b><span class="en">Multi-label</span><span class="ar">متعدد الفئات</span></b><small><span class="en">Classification focus</span><span class="ar">تركيز على التصنيف</span></small></span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon chip-cyan">⌁</span><span><b><span class="en">Explainability</span><span class="ar">قابلية التفسير</span></b><small><span class="en">Visual model insights</span><span class="ar">رؤى بصرية للنموذج</span></small></span></div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="hero-scroll"><span></span> <span class="en">SCROLL TO EXPLORE</span><span class="ar">مرّر للاستكشاف</span></div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="section-wrap strip-inner">
+        <span class="strip-label"><span class="en">BUILT AROUND</span><span class="ar">مبني حول</span></span>
+        <div class="marquee">
+          <div class="marquee-track">
+            <b><span class="en">Medical imaging</span><span class="ar">التصوير الطبي</span></b><i></i>
+            <b><span class="en">Artificial intelligence</span><span class="ar">الذكاء الاصطناعي</span></b><i></i>
+            <b><span class="en">Explainable models</span><span class="ar">نماذج قابلة للتفسير</span></b><i></i>
+            <b><span class="en">Research-led development</span><span class="ar">تطوير يقوده البحث</span></b><i></i>
+            <b><span class="en">Medical imaging</span><span class="ar">التصوير الطبي</span></b><i></i>
+            <b><span class="en">Artificial intelligence</span><span class="ar">الذكاء الاصطناعي</span></b><i></i>
+            <b><span class="en">Explainable models</span><span class="ar">نماذج قابلة للتفسير</span></b><i></i>
+            <b><span class="en">Research-led development</span><span class="ar">تطوير يقوده البحث</span></b><i></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-wrap section-pad" id="about">
+      <div class="section-kicker reveal"><span class="en">01 / ABOUT MOZARAD</span><span class="ar">٠١ / عن مُوزَراد</span></div>
+      <div class="about-grid">
+        <div class="section-heading reveal">
+          <h2>
+            <span class="en">Making medical imaging<br><em>more understandable.</em></span>
+            <span class="ar">جعل التصوير الطبي<br><em>أسهل فهماً.</em></span>
+          </h2>
+        </div>
+        <div class="about-copy reveal delay-1">
+          <p class="large-copy">
+            <span class="en">MozaRad is an AI-powered radiology initiative focused on exploring intelligent support for chest X-ray analysis.</span>
+            <span class="ar">مُوزَراد مبادرة في الأشعة بالذكاء الاصطناعي، تركز على استكشاف الدعم الذكي لتحليل صور الأشعة السينية للصدر.</span>
+          </p>
+          <p>
+            <span class="en">By bringing together medical imaging and machine learning, the project aims to help make image analysis more structured and model outputs easier to inspect. Its direction combines multi-label classification with visual explanation techniques.</span>
+            <span class="ar">بالجمع بين التصوير الطبي وتعلم الآلة، يهدف المشروع إلى جعل تحليل الصور أكثر تنظيماً وتسهيل مراجعة مخرجات النماذج. ويجمع توجهه بين التصنيف متعدد الفئات وتقنيات التفسير البصري.</span>
+          </p>
+          <p class="muted-copy">
+            <span class="en">MozaRad is being developed as a research and technology initiative. It is not a replacement for professional medical judgement.</span>
+            <span class="ar">يُطوَّر مُوزَراد كمبادرة بحثية وتقنية، وليس بديلاً عن الحكم الطبي المهني.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities section-pad" id="capabilities">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span class="en">02 / WHAT WE'RE EXPLORING</span><span class="ar">٠٢ / ما نستكشفه</span></div>
+        <div class="cap-heading">
+          <h2 class="reveal"><span class="en">From image data<br>to <em>clearer insights.</em></span><span class="ar">من بيانات الصور<br>إلى <em>رؤى أوضح.</em></span></h2>
+          <p class="reveal delay-1">
+            <span class="en">A focused set of AI capabilities designed around the chest X-ray workflow.</span>
+            <span class="ar">مجموعة مركّزة من قدرات الذكاء الاصطناعي مصممة حول مسار عمل أشعة الصدر.</span>
+          </p>
+        </div>
+        <div class="cap-grid">
+          <article class="cap-card reveal tilt-target">
+            <div class="glare" aria-hidden="true"></div>
+            <div class="cap-number">01</div><div class="cap-icon">▧</div>
+            <h3><span class="en">Chest X-ray analysis</span><span class="ar">تحليل أشعة الصدر</span></h3>
+            <p><span class="en">Working with chest radiographs as the primary imaging input for AI-assisted analysis.</span><span class="ar">العمل على صور الأشعة السينية للصدر كمدخل تصويري أساسي للتحليل بمساعدة الذكاء الاصطناعي.</span></p>
+            <div class="card-foot"><span class="en">MEDICAL IMAGING</span><span class="ar">تصوير طبي</span> <span>↗</span></div>
+          </article>
+          <article class="cap-card reveal delay-1 tilt-target">
+            <div class="glare" aria-hidden="true"></div>
+            <div class="cap-number">02</div><div class="cap-icon">⌘</div>
+            <h3><span class="en">Multi-label classification</span><span class="ar">التصنيف متعدد الفئات</span></h3>
+            <p><span class="en">Exploring a 15-category classification setup to represent multiple findings and the No Finding class.</span><span class="ar">استكشاف إعداد تصنيف من 15 فئة لتمثيل عدة نتائج معاً، إضافة إلى فئة «لا توجد نتائج».</span></p>
+            <div class="card-foot"><span class="en">DEEP LEARNING</span><span class="ar">تعلم عميق</span> <span>↗</span></div>
+          </article>
+          <article class="cap-card reveal delay-2 tilt-target">
+            <div class="glare" aria-hidden="true"></div>
+            <div class="cap-number">03</div><div class="cap-icon">◉</div>
+            <h3><span class="en">Visual explainability</span><span class="ar">التفسير البصري</span></h3>
+            <p><span class="en">Investigating Grad-CAM visualizations to show which image regions influence a model's output.</span><span class="ar">دراسة تصورات Grad-CAM لإظهار المناطق في الصورة التي تؤثر في مخرجات النموذج.</span></p>
+            <div class="card-foot"><span class="en">MODEL INTERPRETABILITY</span><span class="ar">تفسير النموذج</span> <span>↗</span></div>
+          </article>
+        </div>
+        <p class="cap-disclaimer reveal">
+          <span class="en">These describe the project's technical direction, not validated clinical performance or a confirmed diagnosis.</span>
+          <span class="ar">هذه الأوصاف تعبّر عن التوجه التقني للمشروع، وليست أداءً سريرياً مُعتمداً أو تشخيصاً مؤكداً.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="approach section-wrap section-pad" id="approach">
+      <div class="section-kicker reveal"><span class="en">03 / OUR APPROACH</span><span class="ar">٠٣ / منهجنا</span></div>
+      <div class="approach-grid">
+        <div class="approach-intro reveal">
+          <h2>
+            <span class="en">Technology guided<br>by <em>responsibility.</em></span>
+            <span class="ar">تقنية تقودها<br><em>المسؤولية.</em></span>
+          </h2>
+          <p>
+            <span class="en">We believe useful medical AI should be developed with care: transparent about its limits, understandable to the people evaluating it, and grounded in responsible research.</span>
+            <span class="ar">نؤمن بأن الذكاء الاصطناعي الطبي المفيد يجب أن يُطوَّر بعناية: شفاف حول حدوده، مفهوم لمن يقيّمونه، ومبني على بحث مسؤول.</span>
+          </p>
+        </div>
+        <div class="principles">
+          <div class="principle reveal"><span>01</span><div><h3><span class="en">Research-led</span><span class="ar">يقوده البحث</span></h3><p><span class="en">Building on machine learning methods and medical imaging data.</span><span class="ar">بناءً على أساليب تعلم الآلة وبيانات التصوير الطبي.</span></p></div><b>↗</b></div>
+          <div class="principle reveal"><span>02</span><div><h3><span class="en">Explainability matters</span><span class="ar">التفسير مهم</span></h3><p><span class="en">Exploring visual tools that make model behaviour easier to review.</span><span class="ar">استكشاف أدوات بصرية تسهّل مراجعة سلوك النموذج.</span></p></div><b>↗</b></div>
+          <div class="principle reveal"><span>03</span><div><h3><span class="en">Human judgement first</span><span class="ar">الحكم البشري أولاً</span></h3><p><span class="en">Positioning AI as a supporting technology, never as an independent clinical authority.</span><span class="ar">الذكاء الاصطناعي تقنية داعمة، وليس سلطة سريرية مستقلة أبداً.</span></p></div><b>↗</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mozaic-section section-pad" id="mozaic">
+      <div class="section-wrap mozaic-panel reveal">
+        <div class="mozaic-art" aria-hidden="true">
+          <div class="mosaic m1"></div><div class="mosaic m2"></div><div class="mosaic m3"></div><div class="mosaic m4"></div><div class="mosaic m5"></div><div class="mosaic m6"></div><div class="mosaic m7"></div><div class="mosaic m8"></div><div class="mosaic m9"></div>
+        </div>
+        <div class="mozaic-content">
+          <div class="section-kicker"><span class="en">04 / THE TEAM BEHIND THE INITIATIVE</span><span class="ar">٠٤ / الفريق خلف المبادرة</span></div>
+          <img class="mozaic-official-logo" src="assets-mozaicai-logo.webp" alt="MozaicAI logo" />
+          <h2>
+            <span class="en">One vision.<br><em>Many possibilities.</em></span>
+            <span class="ar">رؤية واحدة.<br><em>احتمالات كثيرة.</em></span>
+          </h2>
+          <p>
+            <span class="en">MozaRad is part of MozaicAI — an initiative bringing AI ideas into practical, meaningful technology projects.</span>
+            <span class="ar">مُوزَراد جزء من MozaicAI، مبادرة تحوّل أفكار الذكاء الاصطناعي إلى مشاريع تقنية عملية وذات معنى.</span>
+          </p>
+          <span class="mozaic-caption"><span class="pulse-dot"></span>
+            <span class="en">AN INITIATIVE BY MOZAICAI</span><span class="ar">مبادرة من MozaicAI</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="closing-line"></div>
+      <p class="eyebrow reveal">
+        <span class="en">THE FUTURE OF MEDICAL AI IS A COLLABORATIVE JOURNEY</span>
+        <span class="ar">مستقبل الذكاء الاصطناعي الطبي رحلة تعاونية</span>
+      </p>
+      <h2 class="reveal">
+        <span class="en">Better tools begin<br>with <em>better questions.</em></span>
+        <span class="ar">أدوات أفضل تبدأ<br>بـ<em>أسئلة أفضل.</em></span>
+      </h2>
+      <div class="closing-actions reveal">
+        <button class="button button-primary magnetic" id="askBtn" type="button"><span class="en">Ask our assistant</span><span class="ar">اسأل المساعد</span> <span>✦</span></button>
+        <a class="button button-ghost magnetic" href="#top"><span class="en">Back to top</span><span class="ar">العودة للأعلى</span> <span>↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="brand" href="#top"><img class="brand-logo footer-logo" src="assets-mozarad-logo.webp" alt="MozaRad logo" /><span class="brand-name">Moza<span>Rad</span></span></a>
+      <p>
+        <span class="en">An AI-powered radiology initiative by <strong>MozaicAI</strong>.</span>
+        <span class="ar">مبادرة أشعة بالذكاء الاصطناعي من <strong>MozaicAI</strong>.</span>
+      </p>
+      <span class="copyright">© <span id="year"></span> MozaRad. <span class="en">All rights reserved.</span><span class="ar">جميع الحقوق محفوظة.</span></span>
+    </div>
+    <div class="section-wrap footer-disclaimer">
+      <span class="en">MozaRad is a technology and research initiative. Information on this website is for general informational purposes only and is not medical advice, a diagnosis, or a substitute for assessment by a qualified healthcare professional.</span>
+      <span class="ar">مُوزَراد مبادرة تقنية وبحثية. المعلومات على هذا الموقع لأغراض عامة فقط، وليست نصيحة طبية ولا تشخيصاً، ولا تُغني عن تقييم أخصائي رعاية صحية مؤهل.</span>
+    </div>
+  </footer>
+
+  <!-- Assistant -->
+  <div class="chat-nudge" id="chatNudge" aria-hidden="true">
+    <span class="en">Curious? Ask me anything about MozaRad.</span><span class="ar">هل تريد معرفة المزيد؟ اسألني عن مُوزَراد.</span>
+  </div>
+  <button class="chat-fab" id="chatFab" aria-label="Open assistant" aria-expanded="false">
+    <span class="fab-ring"></span><span class="fab-icon">✦</span>
+  </button>
+  <section class="chat-panel" id="chatPanel" aria-label="MozaRad assistant" aria-hidden="true">
+    <header class="chat-head">
+      <div>
+        <b><span class="en">MozaRad Assistant</span><span class="ar">مساعد مُوزَراد</span></b>
+        <small><span class="en">General information · not medical advice</span><span class="ar">معلومات عامة · ليست نصيحة طبية</span></small>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close">×</button>
+    </header>
+    <div class="chat-log" id="chatLog" aria-live="polite"></div>
+    <div class="chat-chips" id="chatChips"></div>
+    <form class="chat-form" id="chatForm" autocomplete="off">
+      <input id="chatInput" type="text" maxlength="300"
+        data-ph-en="Ask about the project…" data-ph-ar="اكتب سؤالك عن المشروع…"
+        placeholder="Ask about the project…" aria-label="Message" />
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

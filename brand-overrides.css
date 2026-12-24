@@ -1,0 +1,60 @@
+
+/* Official MozaicAI / MozaRad brand layer */
+:root{
+  --bg:#061a22;
+  --panel:#09232d;
+  --panel2:#0d2b37;
+  --text:#f7fbff;
+  --muted:#a9bdc8;
+  --line:rgba(255,255,255,.12);
+  --cyan:#0EB5EF;
+  --blue:#4E85DD;
+  --indigo:#6E6DD4;
+  --purple:#8F54CB;
+  --magenta:#AF3CC2;
+  --pink:#FF00AC;
+  --brand-gradient:linear-gradient(135deg,#0EB5EF 0%,#4E85DD 22%,#6E6DD4 42%,#8F54CB 60%,#AF3CC2 80%,#FF00AC 100%);
+}
+body{background:var(--bg)}
+.ambient-one{background:#0EB5EF;opacity:.13}
+.ambient-two{background:#FF00AC;opacity:.10}
+.site-header{background:rgba(6,26,34,.86)}
+.brand{gap:10px;letter-spacing:-.5px}
+.brand-logo{width:39px;height:39px;object-fit:contain;border-radius:9px;display:block}
+.brand-name{font:800 20px var(--display);letter-spacing:-.8px}
+.brand-name>span{background:var(--brand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow,.section-kicker{color:#0EB5EF}
+.pulse-dot{background:#0EB5EF;box-shadow:0 0 14px #0EB5EF}
+.hero h1 em,.section-heading em,.cap-heading em,.approach em,.mozaic-content em,.closing h2 em{background:var(--brand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.button-primary{background:var(--brand-gradient);color:#071821}
+.button:hover{box-shadow:0 10px 35px #0EB5EF30}
+.header-cta span,.text-link span,.hero-note .note-line{color:#0EB5EF}
+.note-line{background:var(--brand-gradient)}
+.hero-glow{background:linear-gradient(135deg,#0EB5EF,#FF00AC);opacity:.17}
+.scan-live,.chip-cyan{color:#0EB5EF}
+.scan-crosshair{border-color:#0EB5EFAA;box-shadow:0 0 28px #0EB5EF55}
+.scan-crosshair:before,.scan-crosshair:after{background:#0EB5EF88}
+.scan-tag span,.card-foot span,.principle>span{color:#0EB5EF}
+.floating-chip{border-color:#0EB5EF38}
+.chip-icon{color:#4E85DD}
+.trust-strip{background:#08212c}
+.capabilities{background:linear-gradient(180deg,#08232e,#071d27);border-color:#0EB5EF18}
+.cap-card{background:linear-gradient(145deg,#0c2b37,#081f2a);border-color:#0EB5EF24}
+.cap-card:hover{border-color:#8F54CB88}
+.cap-icon{background:var(--brand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.principle:first-child,.principle{border-color:var(--line)}
+.mozaic-panel{background:linear-gradient(110deg,#082630,#102a38 60%,#0b1d2a);border-color:#0EB5EF35}
+.mozaic-art .mosaic{border-color:#0EB5EF70;background:linear-gradient(135deg,#0EB5EF55,#8F54CB33,#FF00AC22)}
+.mozaic-art .m2,.mozaic-art .m4,.mozaic-art .m8{background:linear-gradient(135deg,#4E85DD66,#AF3CC233)}
+.mozaic-art .m5{background:linear-gradient(135deg,#0EB5EF66,#FF00AC33)}
+.mozaic-official-logo{display:block;width:min(100%,410px);height:auto;max-height:100px;object-fit:contain;object-position:left center;margin:8px 0 22px;mix-blend-mode:screen}
+.mozaic-caption .pulse-dot{background:var(--brand-gradient)}
+.site-footer{background:#04131a}
+.footer-logo{width:34px;height:34px}
+.footer-inner>p strong{background:var(--brand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.footer-disclaimer{color:#718b99}
+@media(max-width:700px){
+  .brand-logo{width:35px;height:35px}
+  .brand-name{font-size:18px}
+  .mozaic-official-logo{width:min(100%,330px);max-height:82px}
+}
