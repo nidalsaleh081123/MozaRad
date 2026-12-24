@@ -79,6 +79,32 @@
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
+  /* ---------- Custom cursor (desktop) ---------- */
+  if (fine && !reduce) {
+    document.body.classList.add('custom-cursor');
+    const dot = $('.cursor-dot'), ring = $('.cursor-ring'), label = $('.cursor-label');
+    let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my;
+    addEventListener('pointermove', (e) => {
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = `translate(${mx}px, ${my}px)`;
+    }, { passive: true });
+    (function follow() {
+      rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18;
+      ring.style.transform = `translate(${rx}px, ${ry}px)`;
+      requestAnimationFrame(follow);
+    })();
+    const interactive = 'a, button, input, .cap-card, .principle';
+    document.addEventListener('pointerover', (e) => {
+      const t = e.target;
+      ring.classList.toggle('hover', !!t.closest(interactive));
+      const sc = t.closest('#xrayFrame');
+      ring.classList.toggle('scan', !!sc);
+      label.textContent = sc ? 'SCAN' : '';
+    });
+    document.documentElement.addEventListener('pointerleave', () => { dot.style.opacity = 0; ring.style.opacity = 0; });
+    document.documentElement.addEventListener('pointerenter', () => { dot.style.opacity = 1; ring.style.opacity = 1; });
+  }
+
   /* ---------- Cursor light ---------- */
   if (fine && !reduce) {
     addEventListener('pointermove', (e) => {
